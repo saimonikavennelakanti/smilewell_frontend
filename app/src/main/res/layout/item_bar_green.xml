@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="0dp"
+    android:layout_height="match_parent"
+    android:layout_weight="1"
+    android:gravity="bottom|center_horizontal"
+    android:orientation="vertical">
+
+    <View
+        android:layout_width="32dp"
+        android:layout_height="80dp"
+        android:alpha="0.8"
+        android:background="@drawable/bg_wellness_card" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="D1"
+        android:textColor="#33FFFFFF"
+        android:textSize="10sp"
+        android:alpha="0.5"
+        android:layout_marginBottom="-20dp"/>
+
+</LinearLayout>

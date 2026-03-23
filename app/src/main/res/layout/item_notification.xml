@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingVertical="12dp">
+
+    <!-- Icon Background -->
+    <View
+        android:id="@+id/iconBg"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:background="@drawable/bg_notification_blue"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Icon -->
+    <ImageView
+        android:id="@+id/ivIcon"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:src="@drawable/ic_info_notification"
+        app:layout_constraintBottom_toBottomOf="@id/iconBg"
+        app:layout_constraintEnd_toEndOf="@id/iconBg"
+        app:layout_constraintStart_toStartOf="@id/iconBg"
+        app:layout_constraintTop_toTopOf="@id/iconBg" />
+
+    <!-- Title -->
+    <TextView
+        android:id="@+id/tvNotifTitle"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:text="Notification Title"
+        android:textColor="#1F2937"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:fontFamily="sans-serif-medium"
+        app:layout_constraintEnd_toStartOf="@id/ivIndicator"
+        app:layout_constraintStart_toEndOf="@id/iconBg"
+        app:layout_constraintTop_toTopOf="@id/iconBg" />
+
+    <!-- Message -->
+    <TextView
+        android:id="@+id/tvNotifMessage"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="4dp"
+        android:layout_marginEnd="16dp"
+        android:text="This is the notification message detail."
+        android:textColor="#6B7280"
+        android:textSize="14sp"
+        app:layout_constraintEnd_toStartOf="@id/ivIndicator"
+        app:layout_constraintStart_toEndOf="@id/iconBg"
+        app:layout_constraintTop_toBottomOf="@id/tvNotifTitle" />
+
+    <!-- Time -->
+    <TextView
+        android:id="@+id/tvNotifTime"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="4dp"
+        android:text="2:00 PM"
+        android:textColor="#9CA3AF"
+        android:textSize="12sp"
+        app:layout_constraintStart_toEndOf="@id/iconBg"
+        app:layout_constraintTop_toBottomOf="@id/tvNotifMessage" />
+
+    <!-- Unread Indicator -->
+    <View
+        android:id="@+id/ivIndicator"
+        android:layout_width="8dp"
+        android:layout_height="8dp"
+        android:background="@drawable/bg_dot_active"
+        android:backgroundTint="#10B981"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="@id/iconBg"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/iconBg" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

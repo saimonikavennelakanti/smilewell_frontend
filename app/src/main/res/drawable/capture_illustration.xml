@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+
+    <!-- Phone Frame Background -->
+    <path
+        android:pathData="M60,40 h80 a16,16 0 0 1 16,16 v100 a16,16 0 0 1 -16,16 h-80 a16,16 0 0 1 -16,-16 v-100 a16,16 0 0 1 16,-16"
+        android:fillColor="#0F172A" />
+
+    <!-- Phone Frame Border (Cyan) -->
+    <path
+        android:pathData="M60,40 h80 a16,16 0 0 1 16,16 v100 a16,16 0 0 1 -16,16 h-80 a16,16 0 0 1 -16,-16 v-100 a16,16 0 0 1 16,-16"
+        android:strokeWidth="2"
+        android:strokeColor="#06B6D4" />
+
+    <!-- Upper Teeth Dots/Pills -->
+    <path android:pathData="M70,60 h10 v12 q0,4 -4,4 h-2 q-4,0 -4,-4 z" android:fillColor="#475569" />
+    <path android:pathData="M82,60 h10 v12 q0,4 -4,4 h-2 q-4,0 -4,-4 z" android:fillColor="#475569" />
+    <path android:pathData="M94,60 h10 v12 q0,4 -4,4 h-2 q-4,0 -4,-4 z" android:fillColor="#475569" />
+    <path android:pathData="M106,60 h10 v12 q0,4 -4,4 h-2 q-4,0 -4,-4 z" android:fillColor="#475569" />
+    <path android:pathData="M118,60 h10 v12 q0,4 -4,4 h-2 q-4,0 -4,-4 z" android:fillColor="#475569" />
+    <path android:pathData="M130,60 h10 v12 q0,4 -4,4 h-2 q-4,0 -4,-4 z" android:fillColor="#475569" />
+    <path android:pathData="M142,60 h10 v12 q0,4 -4,4 h-2 q-4,0 -4,-4 z" android:fillColor="#475569" />
+
+    <!-- Upper Teeth Text -->
+    <path
+        android:pathData="M90,85 L110,85"
+        android:strokeWidth="1"
+        android:strokeColor="#2DD4BF" />
+
+    <!-- Horizontal Line separator -->
+    <path
+        android:pathData="M50,110 L150,110"
+        android:strokeWidth="1.5"
+        android:strokeColor="#06B6D4" />
+
+    <!-- Hold steady pill -->
+    <path
+        android:pathData="M80,135 h40 a12,12 0 0 1 12,12 v0 a12,12 0 0 1 -12,12 h-40 a12,12 0 0 1 -12,-12 v0 a12,12 0 0 1 12,-12"
+        android:fillColor="#1E293B" />
+</vector>

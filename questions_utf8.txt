@@ -1,0 +1,11 @@
+﻿id	category	question_text
+1	oral	Did you brush your teeth twice today?
+2	oral	Did you use dental floss today?
+3	oral	Are you experiencing any tooth sensitivity?
+4	oral	Did you consume high-sugar foods or drinks?
+5	oral	Do your gums look red or swollen?
+6	mental	Did you feel overwhelmed by your tasks today?
+7	mental	Did you get at least 7 hours of restful sleep?
+8	mental	Did you engage in any physical activity?
+9	mental	Did you feel a sense of accomplishment today?
+10	mental	Did you spend quality time with friends or family?

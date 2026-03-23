@@ -1,0 +1,200 @@
+:root {
+    --primary-teal: #138A7F;
+    --primary-teal-light: #D7F3EF;
+    --text-title: #102A43;
+    --text-body: #546E7A;
+    --text-secondary: #78909C;
+    --bg-grey: #F5F7FA;
+    --accent-orange: #F57C00;
+    --success-green: #25D366;
+    --emergency-red: #FF5252;
+    --dash-teal-start: #00B894;
+    --dash-teal-end: #009688;
+    --dash-purple: #6C5CE7;
+    --glass-bg: rgba(255, 255, 255, 0.85);
+    --shadow-soft: 0 8px 32px 0 rgba(31, 38, 135, 0.1);
+}
+
+body {
+    font-family: 'Outfit', sans-serif;
+    background-color: var(--bg-grey);
+    color: var(--text-body);
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+h1, h2, h3, h4, .title {
+    color: var(--text-title);
+    font-weight: 700;
+}
+
+.bg-teal {
+    background-color: var(--primary-teal);
+}
+
+.text-teal {
+    color: var(--primary-teal);
+}
+
+.btn-smilewell {
+    background-color: var(--primary-teal);
+    color: white;
+    border-radius: 12px;
+    padding: 12px 24px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    border: none;
+}
+
+.btn-smilewell:hover {
+    background-color: #0f6e65;
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(19, 138, 127, 0.3);
+}
+
+.glass-card {
+    background: var(--glass-bg);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    box-shadow: var(--shadow-soft);
+}
+
+/* Authentication Pages */
+.auth-container {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, var(--bg-grey) 0%, #e0e6ed 100%);
+}
+
+.auth-card {
+    width: 100%;
+    max-width: 450px;
+    padding: 40px;
+}
+
+.form-control {
+    border-radius: 12px;
+    padding: 12px 16px;
+    border: 1px solid #E2E8F0;
+    background-color: #F8FAFC;
+}
+
+.form-control:focus {
+    border-color: var(--primary-teal);
+    box-shadow: 0 0 0 3px rgba(19, 138, 127, 0.1);
+}
+
+/* Dashboard UI */
+.sidebar {
+    height: 100vh;
+    width: 280px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    padding: 30px 20px;
+    background: white;
+    border-right: 1px solid #EDF2F7;
+    z-index: 1000;
+}
+
+.main-content {
+    margin-left: 280px;
+    padding: 40px;
+    min-height: 100vh;
+}
+
+.nav-link {
+    color: var(--text-secondary);
+    padding: 12px 15px;
+    border-radius: 12px;
+    margin-bottom: 8px;
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    font-weight: 500;
+    transition: all 0.2s;
+}
+
+.nav-link i {
+    margin-right: 12px;
+    font-size: 1.2rem;
+}
+
+.nav-link:hover, .nav-link.active {
+    background-color: var(--primary-teal-light);
+    color: var(--primary-teal);
+}
+
+.stat-card {
+    padding: 24px;
+    border-radius: 24px;
+    margin-bottom: 24px;
+    transition: transform 0.3s;
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+}
+
+.progress {
+    height: 8px;
+    border-radius: 4px;
+    background-color: rgba(0, 0, 0, 0.05);
+}
+
+.progress-bar {
+    border-radius: 4px;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 992px) {
+    .sidebar {
+        transform: translateX(-100%);
+        transition: transform 0.3s ease;
+    }
+    
+    .sidebar.show {
+        transform: translateX(0);
+    }
+    
+    .main-content {
+        margin-left: 0;
+        padding: 20px;
+    }
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+    animation: fadeIn 0.5s ease forwards;
+}
+
+/* Password Toggle Styling */
+.toggle-password {
+    border-left: none !important;
+    background-color: #F8FAFC !important;
+    color: var(--text-secondary);
+    cursor: pointer;
+    transition: color 0.2s ease;
+    display: flex;
+    align-items: center;
+    padding-right: 15px;
+}
+
+.toggle-password:hover {
+    color: var(--primary-teal);
+}
+
+.input-group-text {
+    border-color: #E2E8F0;
+}

@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">smilewell</string>
+    <string name="welcome_title">Welcome to SmileWell</string>
+    <string name="welcome_description">Your companion for better oral and mental health. We help you understand how a healthy smile leads to a happier mind.</string>
+    <string name="get_started">Get Started</string>
+    
+    <string name="terms_title">Terms &amp; Privacy</string>
+    <string name="terms_1"><b>1. Health Disclaimer:</b> SmileWell provides information and tools for tracking oral and mental health but is not a substitute for professional medical advice.</string>
+    <string name="terms_2"><b>2. Data Privacy:</b> Your health data is encrypted and stored securely. We never share your personal information without consent.</string>
+    <string name="terms_3"><b>3. Emergency:</b> In case of a medical emergency, please contact your local emergency services immediately.</string>
+    <string name="terms_agree">By continuing, you agree to our Terms of Service and Privacy Policy.</string>
+    <string name="terms_checkbox">I have read and agree to the Terms and Conditions and Privacy Policy.</string>
+    <string name="next">Next</string>
+    <string name="previous">Previous</string>
+
+    <string-array name="contact_categories">
+        <item>Family Member</item>
+        <item>Dentist</item>
+        <item>Helpline</item>
+    </string-array>
+</resources>

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="smilewell_teal">#138A7F</color>
+    <color name="smilewell_teal_light">#D7F3EF</color>
+    <color name="smilewell_text_dark">#102A43</color>
+    <color name="smilewell_text_body">#546E7A</color>
+    <color name="smilewell_text_secondary">#78909C</color>
+    <color name="smilewell_grey_light">#CFD8DC</color>
+    <color name="smilewell_orange">#F57C00</color>
+    <color name="smilewell_orange_light">#FFF3E0</color>
+    <color name="smilewell_background_grey">#F5F7FA</color>
+    <color name="smilewell_input_bg">#F0F2F5</color>
+    <color name="smilewell_text_hint">#90A4AE</color>
+    
+    <!-- Feature Colors -->
+    <color name="smilewell_text_otp">#000000</color>
+    <color name="smilewell_green_dark">#00695C</color>
+    <color name="smilewell_green_light">#A5D6A7</color>
+    <!-- Login Colors -->
+    <color name="smilewell_teal_login">#009688</color> <!-- Matches the button color -->
+    <color name="smilewell_text_title">#102A43</color>
+    <color name="smilewell_text_body_login">#546E7A</color>
+    
+    <!-- Dashboard Colors -->
+    <color name="dashboard_bg">#F8FAFB</color>
+    <color name="dashboard_card_blue">#E3F2FD</color>
+    <color name="dashboard_card_green">#E8F5E9</color>
+    <color name="dashboard_card_orange">#FFF3E0</color>
+    <color name="dashboard_accent_teal">#26A69A</color>
+    <color name="dashboard_text_primary">#263238</color>
+    <color name="dashboard_text_secondary">#78909C</color>
+
+    <!-- High-Fidelity Dashboard Colors -->
+    <color name="dash_teal_start">#00B894</color>
+    <color name="dash_teal_end">#009688</color>
+    <color name="dash_purple_main">#6C5CE7</color>
+    <color name="dash_purple_light">#EFEEFC</color>
+    <color name="dash_orange_main">#FAB1A0</color>
+    <color name="dash_orange_light">#FFF6E9</color>
+    <color name="dash_green_success">#25D366</color>
+    <color name="dash_green_light">#E9FAF1</color>
+    <color name="dash_red_emergency">#FF5252</color>
+    <color name="dash_assessment_start">#00CEC9</color>
+    <color name="dash_assessment_end">#017EB8</color>
+    <color name="dash_text_dark">#102A43</color>
+    <color name="dash_text_gray">#627D98</color>
+    <!-- Oral Scan Screen Colors -->
+    <color name="oral_scan_tip_bg">#FFFBEB</color>
+    <color name="oral_scan_tip_text">#B45309</color>
+    <color name="oral_scan_step_bg">#138A7F</color>
+    <color name="oral_scan_progress_unfilled">#E2E8F0</color>
+    <color name="oral_scan_progress_completed">#99E2D8</color>
+    <color name="oral_scan_success_green">#10B981</color>
+
+    <!-- Voice Assistant Colors -->
+    <color name="voice_bg">#0B1021</color>
+    <color name="voice_card_bg">#1E2538</color>
+    <color name="voice_input_bg">#283046</color>
+    <color name="voice_card_stroke">#2D3748</color>
+    <color name="voice_gradient_start">#FF7E5F</color>
+    <color name="voice_gradient_end">#FEB47B</color>
+</resources>

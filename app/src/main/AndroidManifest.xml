@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.CAMERA" />
+
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="false" />
+
+    <application
+        android:allowBackup="true"
+        android:usesCleartextTraffic="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Smilewell">
+
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+
+        <activity
+            android:name=".DailyHealthCheckActivity"
+            android:exported="false" />
+        <activity
+            android:name=".NotificationsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ProfileActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Question1Activity"
+            android:exported="false" />
+        <activity
+            android:name=".Question2Activity"
+            android:exported="false" />
+        <activity
+            android:name=".Question3Activity"
+            android:exported="false" />
+        <activity
+            android:name=".Question4Activity"
+            android:exported="false" />
+        <activity
+            android:name=".Question5Activity"
+            android:exported="false" />
+        <activity
+            android:name=".Question6Activity"
+            android:exported="false" />
+        <activity
+            android:name=".Question7Activity"
+            android:exported="false" />
+        <activity
+            android:name=".Question8Activity"
+            android:exported="false" />
+        <activity
+            android:name=".Question9Activity"
+            android:exported="false" />
+        <activity
+            android:name=".Question10Activity"
+            android:exported="false" />
+        <activity
+            android:name=".HelpSupportActivity"
+            android:exported="false" />
+        <activity
+            android:name=".AssessmentResultsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".AssessmentResultVoiceActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ViewFullDetailsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ViewDetailsVoiceActivity"
+            android:exported="false" />
+        <activity
+            android:name=".VoiceAssisstance1Activity"
+            android:exported="false" />
+        <activity
+            android:name=".UploadPhotoActivity"
+            android:exported="false" />
+        <activity
+            android:name=".OralScanActivity"
+            android:exported="false" />
+        <activity
+            android:name=".HealthHistoryActivity"
+            android:exported="false" />
+        <activity
+            android:name=".HealthTrendsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ResultProgressActivity"
+            android:exported="false" />
+        <activity
+            android:name=".OralScanIntroActivity"
+            android:exported="false" />
+        <activity
+            android:name=".OralScanStep2Activity"
+            android:exported="false" />
+        <activity
+            android:name=".OralScanStep3Activity"
+            android:exported="false" />
+        <activity
+            android:name=".OralScanStep4Activity"
+            android:exported="false" />
+        <activity
+            android:name=".OralScanReadyActivity"
+            android:exported="false" />
+        <activity
+            android:name=".CameraPermissionActivity"
+            android:exported="false" />
+        <activity
+            android:name=".OralHealthAssessmentActivity"
+            android:exported="false" />
+        <activity
+            android:name=".EditProfileActivity"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="false" />
+        <activity
+            android:name=".FeaturesActivity"
+            android:exported="false" />
+        <activity
+            android:name=".VerificationForgotActivity"
+            android:exported="false" />
+        <activity
+            android:name=".NewPasswordActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ResetPasswordActivity"
+            android:exported="false" />
+        <activity
+            android:name=".VerifiedSuccessActivity"
+            android:exported="false" />
+        <activity
+            android:name=".VerificationActivity"
+            android:exported="false" />
+        <activity
+            android:name=".SignupActivity"
+            android:exported="false" />
+        <activity
+            android:name=".LoginSuccessActivity"
+            android:exported="false" />
+        <activity
+            android:name=".LoginActivity"
+            android:exported="false" />
+        <activity
+            android:name=".TermsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".PrivacyPolicyActivity"
+            android:exported="false" />
+        <activity
+            android:name=".SelectLanguageActivity"
+            android:exported="false" />
+        <activity
+            android:name=".NotificationSettingsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".MyMedicationsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".AddMedicationActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ClinicVisitsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".AddVisitActivity"
+            android:exported="false" />
+        <activity
+            android:name=".EmergencyContactsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".AddContactActivity"
+            android:exported="false" />
+        <activity
+            android:name=".VoiceAssistantActivity"
+            android:exported="false" />
+        <activity
+            android:name=".WelcomeActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".TermsAndConditionsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".AnalysisWaitActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ScanResultActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ScanResultsVoiceActivity"
+            android:exported="false" />
+    </application>
+
+</manifest>

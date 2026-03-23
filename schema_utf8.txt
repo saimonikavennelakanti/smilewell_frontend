@@ -1,0 +1,15 @@
+﻿Field	Type	Null	Key	Default	Extra
+id	int(11)	NO	PRI	NULL	auto_increment
+category	enum('oral','mental')	NO		NULL	
+question_text	text	NO		NULL	
+Field	Type	Null	Key	Default	Extra
+id	int(11)	NO	PRI	NULL	auto_increment
+result_id	int(11)	NO	MUL	NULL	
+question_id	int(11)	NO	MUL	NULL	
+user_choice	enum('Yes','No','Sometimes')	NO		NULL	
+Field	Type	Null	Key	Default	Extra
+id	int(11)	NO	PRI	NULL	auto_increment
+user_id	int(11)	NO		NULL	
+oral_score	int(11)	NO		NULL	
+mental_score	int(11)	NO		NULL	
+submission_date	timestamp	NO		current_timestamp()	

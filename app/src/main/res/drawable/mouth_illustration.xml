@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <!-- Main Outer Oval (Face outline) -->
+    <path
+        android:pathData="M100,20 C140,20 170,60 170,110 C170,160 140,195 100,195 C60,195 30,160 30,110 C30,60 60,20 100,20"
+        android:strokeWidth="2"
+        android:strokeColor="#4FD1C5" />
+    
+    <!-- Mouth shape (Upper/Lower teeth area) -->
+    <path
+        android:pathData="M65,115 L135,115 C135,115 135,150 100,150 C65,150 65,115 65,115 Z"
+        android:strokeWidth="2"
+        android:strokeColor="#4FD1C5" />
+
+    <!-- Focused Area (Dashed box inside mouth) -->
+    <path
+        android:pathData="M75,125 L125,125 L125,145 L75,145 Z"
+        android:strokeWidth="2"
+        android:strokeColor="#F57C00" />
+
+    <!-- Up Arrow on top -->
+    <path
+        android:pathData="M100,10 L100,35 M100,10 L90,20 M100,10 L110,20"
+        android:strokeWidth="2"
+        android:strokeColor="#138A7F" />
+</vector>
